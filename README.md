@@ -31,4 +31,4 @@ Follow these steps to spin up the corporate environment locally.
 ### 1. Clone the Repository
 ```bash
 git clone [https://github.com/ashil004/nsm-web-app](https://github.com/ashil004/nsm-web-app)
-cd nsm-group
+cd nsm-web-app
