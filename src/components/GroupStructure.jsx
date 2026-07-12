@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Plane, Fish, HardHat, Cpu } from 'lucide-react';
+import { Plane, Fish, HardHat, Cpu, Briefcase, Sun } from 'lucide-react';
 
 // Swiper React components and modules
 import { Swiper, SwiperSlide } from 'swiper/react';
@@ -13,36 +13,44 @@ import 'swiper/css';
 import 'swiper/css/pagination';
 
 export default function GroupStructure() {
-  const groupData = [
-    {
-      title: "NSM Tours & Travels",
-      icon: <Plane className="text-[#d4af37]" size={20} />,
-      
-      desc: "Visa Processing (Tourist & Business), premium Hajj & Umrah management, and Student Visa consultation for UK, Australia (Sydney campus admissions) and beyond.",
-      tags: ["VISA PROCESSING", "HAJJ & UMRAH", "STUDENT VISA"]
-    },
-    {
-      title: "NSM Agro & Fisheries",
-      icon: <Fish className="text-[#d4af37]" size={20} />,
-      
-      desc: "Modern commercial multi-species aquaculture — Tilapia, Prawn, Eel — and integrated sustainable agricultural projects.",
-      tags: ["AQUACULTURE", "SUSTAINABLE FARMING", "AGRI-TECH"]
-    },
-    {
-      title: "NSM Trading",
-      icon: <HardHat className="text-[#d4af37]" size={20} />,
-      
-      desc: "Reliable supply and heavy logistics for mega infrastructure projects — Rod, Cement, Tractor-trailer and specialised equipment supply.",
-      tags: ["INFRASTRUCTURE SUPPLY", "HEAVY LOGISTICS", "EQUIPMENT"]
-    },
-    {
-      title: "NSM IT & Power",
-      icon: <Cpu className="text-[#d4af37]" size={20} />,
-      
-      desc: "Custom software development, corporate digital branding, and strategic consultancy for large-scale renewable energy — solar power plants and grid integration.",
-      tags: ["SOFTWARE", "DIGITAL BRANDING", "SOLAR ENERGY"]
-    }
-  ];
+   const groupData = [
+  {
+    title: "NSM Strategic Liaison & Consultancy",
+    icon: <Briefcase className="text-[#d4af37]" size={20} />,
+    desc: "International Corporate Liaison, Foreign JV Matchmaking, and Govt. relations. Specializing in Higher-Class Contractor Licensing, Public-Private Partnership (PPP) facilitation, and comprehensive Tender Management for mega projects.",
+    tags: ["CORPORATE LIAISON", "GOVT. RELATIONS", "TENDER MANAGEMENT", "PPP FACILITATION"]
+  },
+  {
+    title: "NSM Tours & Travels",
+    icon: <Plane className="text-[#d4af37]" size={20} />,
+    desc: "Comprehensive worldwide air ticketing, global Visa Processing (Tourist & Business), premium Hajj, Umrah & Islamic Tourism packages, along with global Student Visa & Institutional Admission support.",
+    tags: ["AIR TICKETING", "VISA PROCESSING", "HAJJ & UMRAH", "STUDENT VISA"]
+  },
+  {
+    title: "NSM Agro & Fisheries",
+    icon: <Fish className="text-[#d4af37]" size={20} />,
+    desc: "Large-scale commercial multi-species aquaculture operations, eco-friendly production management, and premium chemical-free safe food production strategically compliant for international export markets.",
+    tags: ["AQUACULTURE", "SAFE FOOD EXPORT", "ECO FARMING"]
+  },
+  {
+    title: "NSM Import, Export & Trading",
+    icon: <HardHat className="text-[#d4af37]" size={20} />,
+    desc: "Facilitating high-volume international import-export operations, global commodity trading, industrial bulk sourcing (Rod, Cement, and structural essentials), and managing heavy logistical supply chains for mega infrastructure developments",
+    tags: ["IMPORT & EXPORT", "GLOBAL TRADING", "INDUSTRIAL SOURCING", "HEAVY LOGISTICS"]
+  },
+  {
+    title: "NSM IT (Information Technology)",
+    icon: <Cpu className="text-[#d4af37]" size={20} />,
+    desc: "Crafting custom enterprise software solutions, secure corporate web applications, end-to-end e-commerce infrastructure, cloud platform management, and advanced digital branding services.",
+    tags: ["SOFTWARE DEVELOPMENT", "E-COMMERCE", "DIGITAL BRANDING"]
+  },
+  {
+    title: "NSM Power (Renewable Energy)",
+    icon: <Sun className="text-[#d4af37]" size={20} />,
+    desc: "Strategic planning, grid integration, and deployment of large-scale solar power initiatives. Research and development of advanced wind and hydro turbine technology to maximize eco-friendly clean energy production.",
+    tags: ["SOLAR SOLUTIONS", "GRID INTEGRATION", "TURBINE POWER"]
+  }
+];
 
   return (
     <section id="group-structure" className="py-24 bg-[#0f172a] relative overflow-hidden">
