@@ -67,7 +67,7 @@ export default function Hero() {
               className="flex flex-col sm:flex-row items-center gap-4 pt-4"
             >
               <button 
-                onClick={() => scrollToSection('ventures')} 
+                onClick={() => scrollToSection('services')} 
                 className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-[#d4af37] to-[#b89424] text-[#0f172a] rounded-lg font-bold text-lg shadow-xl hover:shadow-[#d4af37]/20 hover:scale-[1.02] transition-all text-center"
               >
                 Explore Our Ventures
