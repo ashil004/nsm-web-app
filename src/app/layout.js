@@ -16,6 +16,10 @@ const geistMono = Geist_Mono({
 export const metadata = {
   title: "NSM Private Limited",
   description: "Your strategic partner for high-level government & private sector liaison, mega project feasibility, and international corporate compliance solutions.",
+  verification: {
+    
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
+  },
 };
 
 export default function RootLayout({ children }) {
