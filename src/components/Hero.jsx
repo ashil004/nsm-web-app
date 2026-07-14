@@ -2,10 +2,15 @@
 
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plane, Fish, Globe, Laptop, X } from 'lucide-react'; // প্রাসঙ্গিক আইকনগুলো ইমপোর্ট করা হয়েছে
+import { Plane, Fish, Globe, Laptop, X } from 'lucide-react'; 
+import { useLanguage } from '@/context/LanguageContext'; // সঠিক পাথ দিন
+import { translations } from '@/localeData'; // সঠিক পাথ দিন
 
 export default function Hero() {
   const [selectedVertical, setSelectedVertical] = useState(null);
+  const { lang } = useLanguage();
+
+  const t = translations[lang]?.Hero || translations['en'].Hero;
 
   const scrollToSection = (id) => {
     const element = document.getElementById(id);
@@ -14,53 +19,53 @@ export default function Hero() {
     }
   };
 
-  // আপনার ফাইনাল লেআউট অনুযায়ী ওয়ান-টু-ওয়ান কন্টেন্ট ম্যাপিং
+  // ল্যাঙ্গুয়েজ অনুযায়ী ডাইনামিক ডাটা ম্যাপিং
   const verticals = [
     { 
-      name: "NSM Tours & Travels", 
+      name: t.travels.name, 
       icon: <Plane className="text-[#d4af37]" size={18} />,
       modalIcon: <Plane className="text-[#d4af37]" size={32} />,
       details: (
         <ul className="space-y-2 text-slate-300 text-sm md:text-base list-disc list-inside">
-          <li>Worldwide Air Ticketing</li>
-          <li>Visa Processing (Tourist & Business)</li>
-          <li>Hajj, Umrah & Islamic Tourism Packages</li>
-          <li>Student Visa & Admission Support</li>
+          <li>{t.travels.li1}</li>
+          <li>{t.travels.li2}</li>
+          <li>{t.travels.li3}</li>
+          <li>{t.travels.li4}</li>
         </ul>
       )
     },
     { 
-      name: "NSM Agro & Fisheries", 
+      name: t.agro.name, 
       icon: <Fish className="text-[#d4af37]" size={18} />,
       modalIcon: <Fish className="text-[#d4af37]" size={32} />,
       details: (
         <div className="space-y-3 text-slate-300 text-sm md:text-base">
-          <p><strong>Commercial Aquaculture Operations</strong> Managing ongoing, large-scale multi-species fish farming and modern sustainable agricultural supply chains.</p>
-          <p><strong>International Safe Food Export</strong> Strategically developing premium, chemical-free aquaculture products aimed at meeting strict global bio-safety and compliance standards for international food export markets.</p>
-          <p><strong>Eco-Friendly Production</strong> Implementing advanced eco-friendly pond management to ensure the highest quality trace-certified food production.</p>
+          <p><strong className="text-[#d4af37]">{t.agro.title1}</strong> {t.agro.desc1}</p>
+          <p><strong className="text-[#d4af37]">{t.agro.title2}</strong> {t.agro.desc2}</p>
+          <p><strong className="text-[#d4af37]">{t.agro.title3}</strong> {t.agro.desc3}</p>
         </div>
       )
     },
     { 
-      name: "NSM Trading", 
+      name: t.trading.name, 
       icon: <Globe className="text-[#d4af37]" size={18} />,
       modalIcon: <Globe className="text-[#d4af37]" size={32} />,
       details: (
         <div className="space-y-3 text-slate-300 text-sm md:text-base">
-          <p><strong>International Import & Export Operations</strong> Facilitating global trade, bulk commodity sourcing, and seamless cross-border supply chain management.</p>
-          <p><strong>Industrial Material Sourcing</strong> Reliable supply and distribution of premium construction materials, including Rod, Cement, and other structural essentials.</p>
-          <p><strong>Heavy Logistics Support</strong> Provision of heavy equipment, tractor-trailers, and specialized logistics management for mega infrastructure projects.</p>
+          <p><strong className="text-[#d4af37]">{t.trading.title1}</strong> {t.trading.desc1}</p>
+          <p><strong className="text-[#d4af37]">{t.trading.title2}</strong> {t.trading.desc2}</p>
+          <p><strong className="text-[#d4af37]">{t.trading.title3}</strong> {t.trading.desc3}</p>
         </div>
       )
     },
     { 
-      name: "NSM IT(Information Technology)", 
+      name: t.it.name, 
       icon: <Laptop className="text-[#d4af37]" size={18} />,
       modalIcon: <Laptop className="text-[#d4af37]" size={32} />,
       details: (
         <div className="space-y-3 text-slate-300 text-sm md:text-base">
-          <p><strong>Software & Web Development</strong> Crafting custom enterprise software solutions, corporate websites, and secure web applications tailored to business needs.</p>
-          <p><strong>Online-Based Digital Services</strong> Delivering end-to-end e-commerce solutions, cloud-based platform management, and advanced digital branding services.</p>
+          <p><strong className="text-[#d4af37]">{t.it.title1}</strong> {t.it.desc1}</p>
+          <p><strong className="text-[#d4af37]">{t.it.title2}</strong> {t.it.desc2}</p>
         </div>
       )
     }
@@ -85,7 +90,7 @@ export default function Hero() {
             >
               <span className="w-2 h-2 bg-[#d4af37] rounded-full animate-pulse"></span>
               <span className="text-xs font-medium text-slate-300 uppercase tracking-wider">
-                Infrastructure & Corporate Consultancy
+                {t.badge}
               </span>
             </motion.div>
             
@@ -95,7 +100,7 @@ export default function Hero() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight"
             >
-              NSM <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#d4af37] via-[#f3e5ab] to-[#d4af37]">Strategic Liaison</span>
+              {t.headline_normal} <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#d4af37] via-[#f3e5ab] to-[#d4af37]">{t.headline_gradient}</span>
             </motion.h1>
             
             <motion.p 
@@ -104,7 +109,7 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.4 }}
               className="text-lg text-slate-300 max-w-2xl leading-relaxed"
             >
-              Bridging Opportunities, Securing Compliances, and Powering Global Ventures.
+              {t.paragraph}
             </motion.p>
 
             <motion.div 
@@ -117,13 +122,13 @@ export default function Hero() {
                 onClick={() => scrollToSection('services')} 
                 className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-[#d4af37] to-[#b89424] text-[#0f172a] rounded-lg font-bold text-lg shadow-xl hover:shadow-[#d4af37]/20 hover:scale-[1.02] transition-all text-center"
               >
-                Explore Our Ventures
+                {t.btn_explore}
               </button>
               <button 
                 onClick={() => scrollToSection('contact')} 
                 className="w-full sm:w-auto px-8 py-4 bg-slate-800/80 hover:bg-slate-700 border border-slate-700 rounded-lg font-semibold text-lg text-white transition-all text-center"
               >
-                Let's Connect
+                {t.btn_connect}
               </button>
             </motion.div>
           </div>
@@ -137,9 +142,9 @@ export default function Hero() {
           >
             <div className="absolute top-0 left-10 right-10 h-[1px] bg-gradient-to-r from-transparent via-[#d4af37]/40 to-transparent"></div>
             
-            <h3 className="text-[#d4af37] text-xs font-bold uppercase tracking-widest mb-2">NSM Group Structure</h3>
+            <h3 className="text-[#d4af37] text-xs font-bold uppercase tracking-widest mb-2">{t.right_title}</h3>
             <p className="text-white text-lg font-semibold mb-6 leading-snug">
-              Delivering institutional-grade operations across our strategic ventures.
+              {t.right_subtitle}
             </p>
 
             <div className="space-y-3.5">
@@ -158,7 +163,6 @@ export default function Hero() {
                     <span className="text-slate-200 font-medium tracking-wide sm:text-base text-sm">
                       {vertical.name}
                     </span>
-                    
                   </div>
                 </motion.div>
               ))}
@@ -168,7 +172,7 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* --- Dynamic Modal Structure --- */}
+      
       <AnimatePresence>
         {selectedVertical && (
           <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
@@ -187,19 +191,12 @@ export default function Hero() {
               transition={{ type: "spring", duration: 0.5 }}
               className="bg-[#1e293b] border border-slate-700/80 rounded-2xl p-6 md:p-8 max-w-lg w-full relative shadow-2xl z-10 max-h-[85vh] overflow-y-auto custom-scrollbar"
             >
-              {/* <button 
-                onClick={() => setSelectedVertical(null)}
-                className="absolute top-4 right-4 text-slate-400 hover:text-white p-1.5 bg-slate-800 rounded-lg border border-slate-700/50 transition-all"
-              >
-                <X size={18} />
-              </button> */}
-
               <div className="flex items-center space-x-4 mb-5 border-b border-slate-700/50 pb-4">
                 <div className="p-3 bg-slate-900 rounded-xl border border-slate-700">
                   {selectedVertical.modalIcon}
                 </div>
                 <div>
-                  <span className="text-xs font-bold uppercase tracking-widest text-[#d4af37]">NSM Global Ventures</span>
+                  <span className="text-xs font-bold uppercase tracking-widest text-[#d4af37]">{t.badge_modal}</span>
                   <h4 className="text-xl md:text-2xl font-bold text-white leading-tight">{selectedVertical.name}</h4>
                 </div>
               </div>
@@ -214,7 +211,7 @@ export default function Hero() {
                   onClick={() => setSelectedVertical(null)}
                   className="px-5 py-2 bg-slate-800 text-sm font-semibold text-white rounded-lg hover:bg-slate-700 transition-all border border-slate-700"
                 >
-                  Close Window
+                  {t.btn_close}
                 </button>
               </div>
             </motion.div>
