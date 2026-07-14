@@ -5,7 +5,7 @@ import { Mail, Phone, MapPin } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 import { translations } from '@/localeData';
 
-// কাস্টম গোল্ডেন ফেসবুক আইকন (নিরাপদ SVG)
+
 const FacebookIcon = ({ size = 20 }) => (
   <svg
     viewBox="0 0 24 24"
@@ -18,7 +18,7 @@ const FacebookIcon = ({ size = 20 }) => (
   </svg>
 );
 
-// কাস্টম গোল্ডেন লিঙ্কডইন আইকন (নিরাপদ SVG)
+
 const LinkedinIcon = ({ size = 20 }) => (
   <svg
     viewBox="0 0 24 24"
@@ -31,7 +31,7 @@ const LinkedinIcon = ({ size = 20 }) => (
   </svg>
 );
 
-// কাস্টম গোল্ডেন হোয়াটসঅ্যাপ আইকন
+
 const WhatsAppIcon = ({ size = 20 }) => (
   <svg 
     viewBox="0 0 24 24" 
@@ -47,7 +47,7 @@ const WhatsAppIcon = ({ size = 20 }) => (
 export default function Footer() {
   const { lang } = useLanguage();
   
-  // ট্রান্সলেশন অবজেক্ট থেকে কন্টেন্ট লোড করা
+  
   const t = translations[lang]?.Footer || translations['en'].Footer;
   const navT = translations[lang]?.Header || translations['en'].Header;
 
@@ -59,24 +59,24 @@ export default function Footer() {
     }
   };
 
-  // সোশ্যাল মিডিয়া ডাটা সেটআপ (কাস্টম SVG কম্পোনেন্ট ব্যবহার করা হয়েছে)
+  
   const socialLinks = [
     {
       name: 'Facebook',
       icon: <FacebookIcon size={18} />,
-      href: 'https://facebook.com', // এখানে ফেসবুক পেজের আসল লিঙ্ক দিন
+      href: 'https://facebook.com', 
       hoverClass: 'hover:text-blue-500 hover:border-blue-500/30 hover:bg-blue-500/5'
     },
     {
       name: 'LinkedIn',
       icon: <LinkedinIcon size={18} />,
-      href: 'https://linkedin.com', // এখানে লিঙ্কডইন আইডির আসল লিঙ্ক দিন
+      href: 'https://linkedin.com', 
       hoverClass: 'hover:text-sky-500 hover:border-sky-500/30 hover:bg-sky-500/5'
     },
     {
       name: 'WhatsApp',
       icon: <WhatsAppIcon size={18} />,
-      href: 'https://wa.me/8801885949969', // আপনার হোয়াটস্অ্যাপ লিঙ্ক
+      href: 'https://wa.me/8801885949969', 
       hoverClass: 'hover:text-[#d4af37] hover:border-[#d4af37]/30 hover:bg-[#d4af37]/5'
     }
   ];

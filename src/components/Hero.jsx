@@ -3,8 +3,8 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Plane, Fish, Globe, Laptop, X } from 'lucide-react'; 
-import { useLanguage } from '@/context/LanguageContext'; // সঠিক পাথ দিন
-import { translations } from '@/localeData'; // সঠিক পাথ দিন
+import { useLanguage } from '@/context/LanguageContext'; 
+import { translations } from '@/localeData'; 
 
 export default function Hero() {
   const [selectedVertical, setSelectedVertical] = useState(null);
@@ -19,7 +19,7 @@ export default function Hero() {
     }
   };
 
-  // ল্যাঙ্গুয়েজ অনুযায়ী ডাইনামিক ডাটা ম্যাপিং
+  
   const verticals = [
     { 
       name: t.travels.name, 

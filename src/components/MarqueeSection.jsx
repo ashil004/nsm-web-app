@@ -49,7 +49,7 @@ export default function MarqueeSection() {
         </div>
       </div>
 
-      {/* Global CSS for Smooth Infinite Sliding */}
+      
       <style jsx global>{`
         @keyframes customMarquee {
           0% {
@@ -66,7 +66,7 @@ export default function MarqueeSection() {
           animation: customMarquee 25s linear infinite;
         }
 
-        /* Hover করলে স্লাইডিং পজ (Pause) হবে */
+        
         .group-marquee:hover .marquee-track {
           animation-play-state: paused;
         }

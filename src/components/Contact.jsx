@@ -8,7 +8,7 @@ import emailjs from '@emailjs/browser';
 import { useLanguage } from '@/context/LanguageContext';
 import { translations } from '@/localeData';
 
-// WhatsAppIcon-কে প্রপস (যেমন size) পাস করার ব্যবস্থা রাখা হলো
+
 const WhatsAppIcon = ({ size = 20 }) => (
   <svg 
     viewBox="0 0 24 24" 
@@ -23,7 +23,7 @@ const WhatsAppIcon = ({ size = 20 }) => (
 
 export default function Contact() {
   const { lang } = useLanguage();
-  // ল্যাঙ্গুয়েজ অনুযায়ী কন্টাক্ট ডাটা নিয়ে আসা (ফলব্যাক হিসেবে ইংরেজি থাকবে)
+  
   const t = translations[lang]?.Contact || translations['en'].Contact;
 
   const formRef = useRef(); 
@@ -64,23 +64,23 @@ export default function Contact() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  // ডাইনামিক টাইটেল ব্যবহারের জন্য অ্যারেটি ভেতরে নিয়ে আসা হয়েছে
+  
   const contactInfo = [
     {
       icon: <MapPin className="text-[#d4af37]" size={20} />,
-      title: t.office_title, // ডাইনামিক
-      details: t.office_desc, // ডাইনামিক
+      title: t.office_title, 
+      details: t.office_desc, 
       href: "https://maps.google.com" 
     },
     {
       icon: <Mail className="text-[#d4af37]" size={20} />,
-      title: t.email_title, // ডাইনামিক
+      title: t.email_title, 
       details: "marufnsmgroup@gmail.com",
       href: "mailto:marufnsmgroup@gmail.com"
     },
     {
       icon: <WhatsAppIcon size={20} />,
-      title: t.phone_title, // ডাইনামিক
+      title: t.phone_title, 
       details: "+88 01885 949969",
       href: "https://wa.me/8801885949969" 
     }
@@ -98,10 +98,10 @@ export default function Contact() {
         <div className="text-left max-w-2xl mb-16">
           <div className="text-xs font-bold tracking-widest text-[#d4af37] uppercase mb-3 flex items-center gap-2">
             <span className="w-4 h-[1px] bg-[#d4af37]"></span>
-            {t.badge} {/* ডাইনামিক */}
+            {t.badge} 
           </div>
           <h1 className="text-4xl sm:text-5xl font-serif font-bold text-white tracking-tight leading-tight">
-            {t.title_part1} <br />& {t.title_part2} {/* ডাইনামিক */}
+            {t.title_part1} <br />& {t.title_part2} 
           </h1>
         </div>
 
@@ -125,17 +125,17 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-xl font-serif font-bold text-white tracking-wide">
-                      {t.founder_name} {/* ডাইনামিক */}
+                      {t.founder_name} 
                     </p>
                     <h4 className="text-xs font-semibold tracking-wider text-[#d4af37] uppercase mt-0.5">
-                      {t.founder_title} {/* ডাইনামিক */}
+                      {t.founder_title} 
                     </h4>
                   </div>
                 </div>
               </motion.div>
 
               <p className="text-slate-400 text-base leading-relaxed pt-2">
-                {t.desc} {/* ডাইনামিক */}
+                {t.desc} 
               </p>
 
               {/* Contact Cards List */}
@@ -191,7 +191,7 @@ export default function Contact() {
             transition={{ duration: 0.6 }}
             className="lg:col-span-7 bg-[#121b2e]/40 border border-slate-800/80 p-8 sm:p-10 rounded-2xl relative backdrop-blur-sm flex flex-col h-full"
           >
-            {/* Alerts - ডাইনামিক টেক্সট */}
+            
             {submitStatus === 'success' && (
               <div className="mb-6 p-4 bg-emerald-500/10 border border-emerald-500/30 rounded-lg text-emerald-400 text-sm font-medium">
                 {t.alert_success}

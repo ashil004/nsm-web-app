@@ -59,7 +59,7 @@ export default function GroupStructure() {
     }
   ];
 
-  // ৫০ শব্দ বা নির্দিষ্ট ক্যারেক্টার লিমিটে টেক্সট কেটে দেওয়ার জন্য হেল্পার ফাংশন
+  
   const truncateText = (text, limitWords = 15) => {
     const words = text.split(' ');
     if (words.length > limitWords) {
