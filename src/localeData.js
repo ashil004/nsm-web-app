@@ -17,13 +17,13 @@ export const translations = {
       btn_explore: "Explore Our Ventures",
       btn_connect: "Let's Connect",
       
-      // ডানপাশের কার্ড সেকশনের লেখা
+      
       right_title: "NSM Group Structure",
       right_subtitle: "Delivering institutional-grade operations across our strategic ventures.",
       btn_close: "Close Window",
       badge_modal: "NSM Global Ventures",
 
-      // ৪টি সার্ভিসের ভেতরের ডিটেইলস
+      
       travels: {
         name: "NSM Tours & Travels",
         li1: "Worldwide Air Ticketing",
