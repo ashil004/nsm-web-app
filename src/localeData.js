@@ -151,7 +151,7 @@ export const translations = {
       
        
       office_title: "Corporate Headquarters",
-      office_desc: "5th floor, Unit-5D, Azad Center, 55, Purana Polton, Dhaka-1000.",
+      office_desc: "3rd Floor (Above Pubali Bank), 83 Kazi Nazrul Islam Avenue (Opposite to The Daily Star Centre), Karwan Bazar, Dhaka-1215",
       email_title: "Email Liaison",
       phone_title: "Direct Hotlines (WhatsApp)",
       compliance_badge: "NSM International Standards Compliant",
@@ -176,7 +176,7 @@ export const translations = {
       bio: "Your strategic partner for high-level government & private sector liaison, mega project feasibility, and international corporate compliance solutions.",
       quick_links: "Quick Links",
       corporate_hq: "Corporate Headquarters",
-      office_desc: "5th floor, Unit-5D, Azad Center, 55, Purana Polton, Dhaka-1000.",
+      office_desc: "3rd Floor (Above Pubali Bank), 83 Kazi Nazrul Islam Avenue (Opposite to The Daily Star Centre), Karwan Bazar, Dhaka-1215",
       copyright: "NSM Private Limited. All Rights Reserved.",
       designed_by: "Designed with Premium Executive Theme"
     }
@@ -334,7 +334,7 @@ export const translations = {
       
       
       office_title: "প্রধান কার্যালয়",
-      office_desc: "৫ম তলা, ইউনিট-৫ডি, Azad Center, ৫৫, পুরানা পল্টন, ঢাকা-১০০০।",
+      office_desc: "৩য় তলা (পুবালী ব্যাংকের উপরে), ৮৩ কাজী নজরুল ইসলাম এভিনিউ (দ্য ডেইলি স্টার সেন্টারের বিপরীতে), কারওয়ান বাজার, ঢাকা-১২১৫",
       email_title: "ইমেইল যোগাযোগ",
       phone_title: "সরাসরি হটলাইন (হোয়াটসঅ্যাপ)",
       compliance_badge: "NSM আন্তর্জাতিক মান অনুযায়ী পরিচালিত",
@@ -359,7 +359,7 @@ export const translations = {
       bio: "উচ্চ-স্তরের সরকারি ও বেসরকারি খাতের লিয়াজোঁ, মেগা প্রজেক্টের সম্ভাব্যতা যাচাই এবং আন্তর্জাতিক কর্পোরেট কমপ্লায়েন্স সমাধানের জন্য আপনার নির্ভরযোগ্য কৌশলগত অংশীদার।",
       quick_links: "কুইক লিঙ্ক",
       corporate_hq: "প্রধান কার্যালয়",
-      office_desc: "৫ম তলা, ইউনিট-৫ডি, Azad Center, ৫৫, পুরানা পল্টন, ঢাকা-১০০০।",
+      office_desc: "৩য় তলা (পুবালী ব্যাংকের উপরে), ৮৩ কাজী নজরুল ইসলাম এভিনিউ (দ্য ডেইলি স্টার সেন্টারের বিপরীতে), কারওয়ান বাজার, ঢাকা-১২১৫",
       copyright: "এনএসএম প্রাইভেট লিমিটেড। সর্বস্বত্ব সংরক্ষিত।",
       designed_by: "প্রিমিয়াম এক্সিকিউটিভ থিমে ডিজাইন করা"
     }
